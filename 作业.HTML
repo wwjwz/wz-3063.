@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王洲20241943063</title>
+    <style>
+          *{
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color: rgb(226, 214, 106);
+        }
+         .yijihezi{
+            width: 400px;
+            height: 700px;
+            flex-direction: column;
+            margin: auto;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+        }
+        .yijiliebiao{
+            width: 100px;
+            height: 200px;
+        }
+        .yijiliebiao>li{
+            float: left;
+            background-color: #eee ;
+            width: 100px;
+            height: 40px;
+            display: flex;
+           justify-content: center;
+           align-items: center;
+           margin: 10px 3px;
+           border-radius: 5px;
+        }
+        .d1{
+            position: absolute;
+        }
+        .d2{
+            position: relative;
+            top: 120px;
+        }
+        .ejhz1{
+            position: absolute;
+            left: 98px;
+            width: 120px;
+            height: 134px;
+            background-color: #eee;
+            border-radius: 5px;
+            display: none;
+            margin: 10px 5px;
+        }
+        .ejhz2{
+            width: 120px;
+            height: 134px;
+            background-color: #eee;
+            border-radius: 5px;
+            margin: 10px 5px;
+            position: absolute;
+            left: 98px;
+            top: -60px;
+            display: none;
+        }
+        .ejhz3{
+            width: 120px;
+            height: 134px;
+            background-color: #eee;
+            border-radius: 5px;
+            margin: 10px 5px;
+            position: absolute;
+            left: 713px;
+            display: none;
+        }
+        .ejlb1,.ejlb2,.ejlb3{padding: 0px; }
+        .ejlb1>li,.ejlb2>li,.ejlb3>li{
+            display: flex;
+            list-style: none;
+            justify-content: center;
+            margin: 12px;
+        }
+        .yijiliebiao>li:hover>.ejhz1{display: block;}
+        .yijiliebiao>li:hover>.ejhz2{display: block;}
+        .yijiliebiao>li:hover>.ejhz3{display: block;}
+        </style>
+ </head>
+<body>
+    <div class="yijihezi">
+     <ul class="yijiliebiao">
+        <li class="d1">
+            <a href="#">平凡的一天</a>
+            <div class="ejhz1">
+                <ul class="ejlb1">
+                    <li><a href="#">消愁<a></li>
+                    <li><a href="#">哎哟</a></li>
+                    <li><a href="#">盛夏</a></li>
+                </ul>
+             </div>
+            </li>
+            <li class="d2">
+                <a href="#">小王</a>
+             <div class="ejhz2">
+                <ul class="ejlb2">
+                    <li><a href="#">一程山路<a></li>
+                    <li><a href="#">呓语</a></li>
+                    <li><a href="#">水乡</a></li>
+                </ul>
+             </div>
+            </li>
+             <li class="d3">
+                <a href="#">幼鸟指南</a>
+                <div class="ejhz3">
+                <ul class="ejlb3">
+                    <li><a href="#">海上日记<a></li>
+                    <li><a href="#">若有缘由</a></li>
+                    <li><a href="#">城市傍晚</a></li>
+                </ul>
+             </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
